@@ -1,5 +1,5 @@
 ## 功能结构
-<img src="https://i.loli.net/2020/05/17/bW2fqoJGOP7jexp.png" height=430>
+![](https://i.loli.net/2020/05/17/bW2fqoJGOP7jexp.png)
 
 系统主要包括以下六个模块：
 - 数据预处理模块
